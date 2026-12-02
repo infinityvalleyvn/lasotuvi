@@ -1,0 +1,11 @@
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Runtime Logs
+logs/
+*.log
+
+# Local environment overrides
+.env
